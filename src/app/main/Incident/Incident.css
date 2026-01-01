@@ -1,0 +1,33 @@
+.AddIncident {
+  width: 100%;
+}
+
+.divScroll {
+  overflow-x: scroll;
+  height: 759px;
+}
+
+.borderRdaius {
+  border-radius: 0% !important;
+}
+
+.callCaller {
+  white-space: pre-wrap; /* Ensures newlines are respected */
+  word-wrap: break-word; /* Ensures long words break properly */
+}
+
+.igx-grid-th__title {
+  font-size: 15px;
+}
+
+.igx-grid__td-text {
+  font-size: 14px;
+}
+
+.text {
+  font-size: 16px;
+}
+
+.igx-grid__tbody-content {
+  background: none;
+}

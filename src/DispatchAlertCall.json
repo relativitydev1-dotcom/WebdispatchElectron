@@ -1,0 +1,29 @@
+[
+    {
+        "AlertID": 1,
+        "UnitList": "JFD ENG1, EMS EM11 Test 1",
+        "State": "AR 1",
+        "City": "Jonesboro",
+        "CallType": "ACCIDENT W/INJURY",
+        "StreetAddress": "Insertion of caraway/Netteleton",
+        "CallDateTime": "Fri Aug 04 2023 15:40:03 GMT+0530 (India Standard Time)"
+    },
+    {
+        "AlertID": 2,
+        "UnitList": "JFD ENG1, EMS EM11 Test 2",
+        "State": "AR 2",
+        "City": "Jonesboro",
+        "CallType": "STRUCTURE FIRE",
+        "StreetAddress": "SP ROAD 123",
+        "CallDateTime": "Fri Aug 04 2023 16:40:03 GMT+0530 (India Standard Time)"
+    },
+    {
+        "AlertID": 3,
+        "UnitList": "JFD ENG1, EMS EM11 Test 3",
+        "State": "AR 3",
+        "City": "Jonesboro",
+        "CallType": "EMS EMERGENCY",
+        "StreetAddress": "DM ROAD 777",
+        "CallDateTime": "Fri Aug 04 2023 17:00:03 GMT+0530 (India Standard Time)"
+    }
+]

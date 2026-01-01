@@ -1,0 +1,17 @@
+.custom-marker {
+    transform: rotate(90deg) !important;
+    transform-origin: 100% 100% !important;
+}
+
+.fixed-tooltip {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    /* Adjust this if necessary */
+    background-color: white;
+    border: 1px solid black;
+    padding: 10px;
+    z-index: 1000;
+    /* Ensure tooltip appears above other elements */
+}

@@ -1,0 +1,9 @@
+.scrollable-video-call {
+    height: 100%;
+    /* width: 100%; */
+    /* Set desired height */
+    overflow: auto;
+    /* Enable scrolling when content overflows */
+    border: 1px solid #ccc;
+    /* Optional: Add a border for better visibility */
+}

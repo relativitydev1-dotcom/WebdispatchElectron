@@ -1,0 +1,8 @@
+.selectUnreadMessageCls{
+    cursor: pointer;
+}
+
+.selectUnreadMessageCls:hover {
+    font-size: medium;
+    font-weight: 900;
+}

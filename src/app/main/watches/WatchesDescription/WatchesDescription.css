@@ -1,0 +1,55 @@
+.callType {
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.callAddress {
+    font-weight: 800;
+    font-size: 15px;
+    padding-right: 2.4rem
+
+}
+
+.callCaller {
+    font-weight: 12px;
+    font-size: 15px;
+}
+.callPhone {
+    font-weight: 400;
+    font-size: 12px;
+	cursor: pointer
+}
+
+.callCity {
+    font-weight: 800;
+    font-size: 15px;
+    white-space: nowrap
+}
+
+@media screen and (max-width: 1281px) {
+    .callType {
+        font-weight: 700;
+        font-size: 20px;
+    }
+    
+    .callAddress {
+        font-weight: 700;
+        font-size: 12px;
+        padding-right: 2.4rem
+    }
+    
+    .callCaller {
+        font-weight: 12px;
+        font-size: 10px;
+    }
+    .callPhone {
+        font-weight: 300;
+        font-size: 10px;
+        cursor: pointer
+    }
+    .callCity {
+        font-weight: 700;
+        font-size: 12px;
+        white-space: nowrap
+    }
+}

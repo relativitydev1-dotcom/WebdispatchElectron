@@ -1,0 +1,80 @@
+.closeButton {
+    margin-left: 34em;
+}
+
+.modelContentDiv {
+    width: 100%;
+}
+
+.callType {
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.callAddress {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.react-tel-input .form-control {
+    font-size: 16px;
+    background: #FFFFFF;
+    border: 1px solid #CACACA;
+    border-radius: 5px;
+    outline: none;
+    padding: 18.5px 14px 18.5px 58px;
+    transition: box-shadow ease .25s, border-color ease .25s;
+    height: 54px !important;
+    width: 100% !important;
+}
+
+#input-2 {
+    height: 50px;
+    /* Set the desired height for the input field */
+    font-size: 20px;
+    /* Set the desired font size for the input field */
+}
+
+.headingCss {
+    font-weight: 600;
+    font-size: large;
+}
+
+
+.NCICCallType {
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.NCICCallAddress {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.NCICCallCaller {
+    font-weight: 12px;
+    font-size: 15px;
+}
+
+.NCICCallPhone {
+    font-weight: 400;
+    font-size: 12px;
+    cursor: pointer
+}
+
+.NCICImage {
+    padding: 0;
+    width: 119px;
+    height: 119px;
+    position: absolute;
+    top: 215px;
+    object-fit: cover;
+}
+
+.NCICImage2 {
+    padding: 0;
+    width: 119px;
+    height: 119px;
+    object-fit: cover;
+    float: right;
+}

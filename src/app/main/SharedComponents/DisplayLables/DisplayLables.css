@@ -1,0 +1,29 @@
+.callType {
+    font-weight: 750;
+    font-size: 16px;
+}
+
+.callAddress {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.callCaller {
+    font-weight: 12px;
+    font-size: 15px;
+}
+
+.callPhone {
+    font-weight: 400;
+    font-size: 12px;
+    cursor: pointer
+}
+
+.muiltr-h4y409-MuiList-root {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+}

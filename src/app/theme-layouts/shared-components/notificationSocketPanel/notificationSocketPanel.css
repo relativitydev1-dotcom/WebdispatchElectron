@@ -1,0 +1,20 @@
+.NCICCallType {
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.NCICCallAddress {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.NCICCallCaller {
+    font-weight: 12px;
+    font-size: 15px;
+}
+
+.NCICCallPhone {
+    font-weight: 400;
+    font-size: 12px;
+    cursor: pointer
+}

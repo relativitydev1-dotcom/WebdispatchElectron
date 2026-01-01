@@ -1,0 +1,4 @@
+.custom-marker {
+    transform: rotate(90deg) !important;
+    transform-origin: 100% 100% !important;
+}

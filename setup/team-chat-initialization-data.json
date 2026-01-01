@@ -1,0 +1,239 @@
+{
+  "users": [   
+    {
+      "rmdUserID": 1,
+      "id": "user_1",
+      "name": "Admin, Admin U",
+      "custom": {
+      "title": "Relativity Police"
+      },
+      "groupName": "Admin",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 2,
+      "id": "user_4",
+      "name": "Dispatcher, Andrew Dave",
+      "custom":{
+        "title": "Relativity Police"
+      },
+      "groupName": "Dispatchers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  }],
+  "spaces": [   
+    {      
+      "id": "user_1",
+      "name": "Admin, Admin U",
+      "custom": {
+      "title": "Relativity Police",
+      "owner": "u2admin"
+      },
+      "groupName": "Admin",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 2,
+      "id": "user_4",
+      "name": "Dispatcher, Andrew Dave",
+      "custom":{
+        "title": "Relativity Police",
+        "owner": "u2admin"
+      },
+      "groupName": "Dispatchers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 3,
+      "id": "user_10",
+      "name": "Dispatcher, Doug 2",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+    },
+      "groupName": "Dispatchers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 4,
+      "id": "user_11",
+      "name": "Dispatcher, Jennifer Debby",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+      },
+      "groupName": "Dispatchers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 5,
+      "id": "user_14",
+      "name": "Fireman, Joe ",
+      "custom":{
+      "title": "Relativity Fire Department",
+      "owner": "u2admin"
+    }
+      ,
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 6,
+      "id": "user_19",
+      "name": "Jailer, Jenny ",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+      },
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 7,
+      "id": "user_18",
+      "name": "Mcdaniel, Wayne U",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+    },
+      "groupName": "Admin",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Online"
+  },
+  {
+      "rmdUserID": 8,
+      "id": "user_16",
+      "name": "WATSON, CHARLES TIMOTHY",
+      "custom":{
+      "title": "",
+      "owner": "u2admin"
+      },
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 9,
+      "id": "user_2",
+      "name": "Officer, Joe ",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+    },
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 11,
+      "id": "user_5",
+      "name": "Patrolman, Pete A",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+    },
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 12,
+      "id": "user_13",
+      "name": "Sheriff, Susan ",
+      "custom":{
+      "title": "Relativity County Sheriffs Office",
+      "owner": "u2admin"
+    },
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 14,
+      "id": "user_3",
+      "name": "Supervisor, Sam User",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+    },
+      "groupName": "Admin",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 15,
+      "id": "user_6",
+      "name": "Test, Test ",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+    },
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 17,
+      "id": "user_17",
+      "name": "Vines, Vines ",
+      "custom":{
+      "title": "",
+      "owner": "u2admin"
+    },
+      "groupName": "Officers",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  },
+  {
+      "rmdUserID": 19,
+      "id": "user_23",
+      "name": "Watkins, Dillon ",
+      "custom":{
+      "title": "Relativity Police",
+      "owner": "u2admin"
+    },
+      "groupName": "Admin",
+      "rmdStatus": "Logged Out",
+      "mobileStatus": "Offline"
+  }    
+  ],
+  "members": [
+    {
+      "space": "group_1",
+      "members": [
+        "user_1",
+        "user_18",
+        "user_3",
+        "user_23"
+      ]
+    },
+    {
+      "space": "group_3",
+      "members": [
+        "user_4",
+        "user_10",
+        "user_11"
+      ]
+    },
+    {
+      "space": "group_2",
+      "members": [
+       "user_14",
+       "user_19",
+       "user_16",
+       "user_2",
+       "user_5",
+       "user_13",
+       "user_6",
+       "user_17"
+      ]
+    }
+  ]
+} 

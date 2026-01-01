@@ -1,0 +1,41 @@
+.highCss  {
+    display: inline-block;
+    border-left: 5px solid #d84315;
+    height: 100%;
+}
+
+.mediumCss  {
+    display: inline-block;
+    border-left: 5px solid #ff9800;
+    height: 100%;
+}
+
+ .lowCss  {
+    display: inline-block;
+    border-left: 5px solid #039be5;
+    height: 100%;
+}
+
+.fw_8  {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.fw_4  {
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.fw_80  {
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.cardData {
+    cursor: pointer;
+    margin: 1px
+}
+
+.borderRdaius{
+    border-radius: 0% !important;
+}

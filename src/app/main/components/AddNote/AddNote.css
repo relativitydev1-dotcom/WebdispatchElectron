@@ -1,0 +1,174 @@
+div.is-disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+.leaflet-venue-icon {
+  margin-left: -11px !important;
+  margin-top: -27.5px !important;
+}
+
+.noPadding {
+  padding: 0px !important;
+  font-size: xx-small !important;
+}
+
+.MuiButton-label {
+  white-space: pre;
+  display: contents !important;
+}
+
+.DivHide {
+  display: flex;
+}
+
+.rightSideDesktopViewIcon {
+  display: block;
+}
+
+.rightSideMobileViewIcon {
+  display: none;
+}
+
+.scollDiv {
+  overflow-y: hidden;
+  white-space: nowrap;
+}
+
+.Muibutton {
+  margin: 1px;
+}
+
+.message {
+  text-align: center;
+  font-weight: 800;
+  font-size: 25px;
+}
+
+.middleGridHeight {
+  height: 100%;
+}
+
+.middleGrid {
+  height: 100%;
+  padding-top: 50%;
+}
+
+
+@media screen and (max-width: 768px) {
+  .DivHide {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .MuiButton-label {
+    font-size: 9px;
+  }
+
+  .Icon {
+    font-size: 9px;
+  }
+}
+
+@media screen and (max-width: 599px) {
+  .rightSideMobileViewIcon {
+    display: block;
+  }
+
+  .rightSideDesktopViewIcon {
+    display: none;
+  }
+}
+
+
+
+@media screen and (max-width: 1281px),
+screen and (max-height: 1025px) {
+  .lg\:col-span-3 {
+    grid-column: span 3 / span 3 !important;
+  }
+
+  .col-span-10 {
+    grid-column: span 10 / span 10 !important;
+  }
+
+  .fontsize {
+    font-size: 13px;
+    font-weight: 500px;
+  }
+
+  .message {
+    text-align: center;
+    font-weight: 500;
+    font-size: 10px;
+  }
+
+  .middleGridHeight {
+    height: 70%;
+  }
+
+  .middleGrid {
+    height: 70%;
+    padding-top: 50%;
+  }
+
+}
+
+/* @media only screen and (min-width: 582px) and (max-width: 900px) {
+  /* For portrait layouts only */
+/* .buttonGroupCls {
+    display: block;
+    border-radius: 4px;
+  }
+  .Icon {
+    font-size: 12px;
+  }
+  .centerDiv{
+    height: 627px;
+  }
+} * */
+
+
+/* .centerDiv {
+  height: 497px;
+} */
+
+.mapBorder {
+  border: 1px solid #bdbdbda3;
+}
+
+.muiltr-1u3bzj6-MuiFormControl-root-MuiTextField-root {
+  display: inline-flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  vertical-align: top;
+  width: 100%;
+}
+
+.ck-editor__main>div>p {
+  color: black;
+}
+
+
+.ck-rounded-corners .ck.ck-editor__main>.ck-editor__editable,
+.ck.ck-editor__main>.ck-editor__editable.ck-rounded-corners {
+  border-radius: var(--ck-border-radius);
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  min-height: 100px !important;
+}
+
+.SpeechRecognition {
+  padding-bottom: 10px;
+  display: flex;
+}
+
+.SpeechRecognitionText {
+  padding-bottom: 10px;
+}

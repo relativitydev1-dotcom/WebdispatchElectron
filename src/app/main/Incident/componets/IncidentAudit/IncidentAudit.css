@@ -1,0 +1,11 @@
+.igx-grid-th__title {
+  font-size: 15px;
+}
+
+.igx-grid__td-text {
+  font-size: 14px;
+}
+
+.igx-grid__tbody-content {
+  background: none;
+}

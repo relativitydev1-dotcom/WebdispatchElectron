@@ -1,0 +1,55 @@
+.custom-icon {
+    position: relative;
+}
+
+.icon-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-image {
+    width: 30px;
+    height: 30px;
+}
+
+
+
+
+.icon-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+}
+
+.icon-image {
+    width: 100%;
+    height: 100%;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+
+.badge-left {
+    left: -10px;
+    /* Adjust to move the badge to the left */
+}
+
+.badge-right {
+    right: 10px;
+    /* Adjust to move the badge to the right */
+}

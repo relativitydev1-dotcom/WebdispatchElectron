@@ -1,0 +1,33 @@
+.dispatchzoomLevelLegend {
+  position: absolute;
+  font-weight: 800;
+  right: 140px;
+  top: 11px;
+  width: 118%;
+  font-size: 14px;
+}
+
+.dispatchzoomLevelLegend1366 {
+  position: absolute;
+  font-weight: 800;
+  right: 130px;
+  top: 13px;
+  width: 118%;
+  font-size: 11px;
+}
+
+.optionSize {
+  font-size: 14px;
+}
+.optionSize1366 {
+  font-size: 11px;
+}
+
+.unitlabel {
+  font-weight: 400;
+  font-size: 12px;
+}
+.unitlabel1366 {
+  font-weight: 400;
+  font-size: 10px;
+}

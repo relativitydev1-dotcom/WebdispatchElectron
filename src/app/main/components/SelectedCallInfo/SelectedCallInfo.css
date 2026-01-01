@@ -1,0 +1,119 @@
+.callType {
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.callAddress {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.callCaller {
+    font-weight: 12px;
+    font-size: 15px;
+}
+
+.callPhone {
+    font-weight: 400;
+    font-size: 12px;
+    cursor: pointer
+}
+
+/* .pushpincall {
+    margin-left: 50px;
+    padding: 1px
+} */
+
+.dispatchzoomLevelLegends {
+    position: absolute;
+    font-weight: 800;
+    /* right: 130px; */
+    width: 118%;
+}
+
+.dispatchzoomLevelCityCountys {
+    flex-wrap: inherit !important;
+    margin-left: 90px;
+    top: -10px;
+    margin-top: -10px;
+}
+
+.darkmode {
+    margin-top: -10px;
+}
+
+/* .pushunpincall {
+    padding: 1px;
+    background-color: lightgray;
+}
+
+.local_police {
+    padding: 0px;
+} */
+
+.Zoomlevel {
+    display: flex;
+    font-size: 45px;
+    font-weight: 600px;
+}
+
+
+@media screen and (max-width: 1281px) {
+    .callType {
+        padding: 0px;
+        font-weight: 800;
+        font-size: 13px;
+    }
+
+    .callAddress {
+        font-weight: 500;
+        font-size: 12px;
+    }
+
+    .callCaller {
+        font-weight: 12px;
+        font-size: 11px;
+    }
+
+    .callPhone {
+        font-weight: 400;
+        font-size: 11px;
+        cursor: pointer
+    }
+
+    .Zoomlevel {
+        font-weight: 600;
+        font-size: 11px;
+    }
+
+}
+
+@media screen and (max-width: 1365px) {
+    .callType {
+        padding: 0px;
+        font-weight: 800;
+        font-size: 13px;
+    }
+
+    .callAddress {
+        font-weight: 500;
+        font-size: 12px;
+    }
+
+    .callCaller {
+        font-weight: 12px;
+        font-size: 11px;
+    }
+
+    .callPhone {
+        font-weight: 400;
+        font-size: 11px;
+        cursor: pointer
+    }
+
+    .Zoomlevel {
+        font-weight: 600;
+        font-size: 11px;
+    }
+
+}

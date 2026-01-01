@@ -1,0 +1,17 @@
+.dockManagerContent {
+    height: 100%
+}
+
+igc-dockmanager::part(tab-strip-area) {
+    display: none !important;
+}
+
+igc-dockmanager::part(content-pane) {
+    height: calc(100% - 1rem);
+    display: flex;
+    flex-direction: column;
+}
+
+igc-dockmanager::part(splitter-base) {
+    background-color: var(--splitter-color, lightgray) !important;
+}

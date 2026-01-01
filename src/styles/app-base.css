@@ -1,0 +1,220 @@
+/*@tailwind base;*/
+
+/**
+ * Custom base styles
+ */
+
+html {
+  font-size: 62.5%;
+  font-family: "Inter var", Roboto, Helvetica Neue, Arial, sans-serif;
+  background-color: #121212;
+  -webkit-font-smoothing: antialiased;
+  text-size-adjust: 100%;
+}
+
+body {
+  font-size: 13px;
+  line-height: 1.4;
+  overflow-x: hidden;
+}
+
+html,
+body,
+#root {
+  position: relative;
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+.h1 {
+  font-size: 24px;
+}
+
+h2,
+.h2 {
+  font-size: 20px;
+}
+
+h3,
+.h3 {
+  font-size: 16px;
+}
+
+h4,
+.h4 {
+  font-size: 15px;
+}
+
+h5,
+.h5 {
+  font-size: 13px;
+}
+
+h6,
+.h6 {
+  font-size: 12px;
+}
+
+.ps>.ps__rail-y,
+.ps>.ps__rail-x {
+  z-index: 99;
+}
+
+a[role="button"] {
+  text-decoration: none;
+}
+
+[role="tooltip"] {
+  z-index: 9999;
+}
+
+/* Medium Devices, Desktops Only */
+@media only screen and (min-width: 992px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(0, 0, 0, 0);
+  }
+
+  ::-webkit-scrollbar:hover {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(0, 0, 0, 0.06);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 20px;
+  }
+
+  ::-webkit-scrollbar-thumb:active {
+    border-radius: 20px;
+  }
+}
+
+form label {
+  z-index: 99;
+}
+
+body.no-animate *,
+body.no-animate *::before,
+body.no-animate *::after {
+  transition: none !important;
+  animation: none !important;
+}
+
+button:focus {
+  outline: none;
+}
+
+/* Removes webkit's autofill backgorund color */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  transitiondelay: 9999s;
+  transitionproperty: background-color, color;
+}
+
+:focus {
+  outline-color: transparent;
+}
+
+/*fullcalendar Fix*/
+.fc-scrollgrid-section-liquid {
+  height: 1px !important;
+}
+
+/* add zoom level css  */
+.dispatchzoomLevelCityCounty {
+  flex-wrap: inherit !important;
+  right: -150px;
+  bottom: -32px;
+  margin-left: -85px;
+}
+
+.dispatchzoomLevelLegend {
+  position: absolute;
+  font-weight: 800;
+  right: 130px;
+  top: 10px;
+  width: 118%;
+}
+
+.dispatchzoomLevelLegendcurrentMap {
+  position: absolute;
+  font-weight: 800;
+  right: 155px;
+  top: 20px;
+  width: 118%;
+}
+
+.leftGrid {
+  /* transition: all 0.3s linear;  */
+  display: none;
+}
+
+.leftGridBlock {
+  /* transition: all 0.3s linear;  */
+  display: block;
+}
+
+.pinButton {
+  position: fixed;
+  /* bottom: 50em; */
+  z-index: 9999;
+  top: 82px;
+  padding-right: 30px;
+}
+
+.pinButtonIcon {
+  font-size: 3.5rem !important;
+}
+
+.currentMapUnitTabContentPadding {
+  padding-bottom: 1px !important;
+  padding-top: 2px !important;
+}
+
+.MuiCardContent-root:last-child {
+  padding-bottom: 7px;
+}
+
+.MuiCardContent-root {
+  padding: 7px;
+}
+
+@media screen and (max-width: 1365px) and (max-height: 767px) {
+  .MuiCardContent-root {
+    padding: 5px;
+  }
+
+  .MuiCardContent-root:last-child {
+    padding-bottom: 0px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .DashboardHide {
+    display: none;
+  }
+
+  .scrollDashboard {
+    width: 0 !important;
+  }
+}
+
+.unitFilterbtn {
+  top: 150px;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  z-index: 999;
+  width: 100%;
+}
+
+/* React autocomplete dropdown height */
+.sc-gsnTZi {
+  height: 300px;
+  overflow-y: auto;
+}

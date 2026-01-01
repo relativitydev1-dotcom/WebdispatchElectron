@@ -1,0 +1,182 @@
+div.is-disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+.leaflet-venue-icon {
+  margin-left: -11px !important;
+  margin-top: -27.5px !important;
+}
+
+.noPadding {
+  padding: 0px !important;
+  font-size: xx-small !important;
+}
+
+.MuiButton-label {
+  white-space: pre;
+  display: contents !important;
+}
+
+.DivHide {
+  display: flex;
+}
+
+.rightSideDesktopViewIcon {
+  display: block;
+}
+
+.rightSideMobileViewIcon {
+  display: none;
+}
+
+.scollDiv {
+  overflow-y: hidden;
+  white-space: nowrap;
+}
+
+.Muibutton :active {
+  margin: 1px;
+  color: "secondary";
+}
+
+.message {
+  text-align: center;
+  font-weight: 800;
+  font-size: 25px;
+}
+
+.middleGridHeight {
+  height: 100%;
+}
+
+.middleGrid {
+  height: 100%;
+  padding-top: 50%;
+}
+
+.pushpincalls {
+  padding-right: 10px;
+}
+
+.pushunpincalls {
+  padding-right: 10px;
+  background-color: lightgray;
+}
+
+@media screen and (max-width: 768px) {
+  .DivHide {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .MuiButton-label {
+    font-size: 9px;
+  }
+
+  .Icon {
+    font-size: 9px;
+  }
+}
+
+@media screen and (max-width: 599px) {
+  .rightSideMobileViewIcon {
+    display: block;
+  }
+
+  .rightSideDesktopViewIcon {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1281px), screen and (max-height: 1025px) {
+  .lg\:col-span-3 {
+    grid-column: span 3 / span 3 !important;
+  }
+
+  .col-span-10 {
+    grid-column: span 10 / span 10 !important;
+  }
+
+  .fontsize {
+    font-size: 13px;
+    font-weight: 500px;
+  }
+
+  .message {
+    text-align: center;
+    font-weight: 500;
+    font-size: 10px;
+  }
+
+  .middleGridHeight {
+    height: 70%;
+  }
+
+  .middleGrid {
+    height: 70%;
+    padding-top: 50%;
+  }
+}
+
+@media screen and (max-width: 1365px), screen and (max-height: 767px) {
+  .lg\:col-span-3 {
+    grid-column: span 3 / span 3 !important;
+  }
+
+  .col-span-10 {
+    grid-column: span 10 / span 10 !important;
+  }
+
+  .fontsize {
+    font-size: 13px;
+    font-weight: 500px;
+  }
+
+  .message {
+    text-align: center;
+    font-weight: 500;
+    font-size: 10px;
+  }
+
+  .middleGridHeight {
+    height: 70%;
+  }
+
+  .middleGrid {
+    height: 70%;
+    padding-top: 50%;
+  }
+}
+
+.mapBorder {
+  border: 1px solid #bdbdbda3;
+}
+
+.MuiTabs-indicator {
+  height: 4px !important;
+}
+
+[aria-label="scrollable auto tabs exampleTab"] > .MuiTab-root {
+  min-width: 125px;
+}
+
+[aria-label="scrollable auto2 tabs2 exampleTab2"] > .MuiTab-root {
+  min-width: 30px;
+}
+
+@media screen and (max-width: 1280px) {
+  .mapHeight {
+    font-weight: 800;
+    font-size: 18px;
+  }
+}
+
+.scrollableContainer {
+  max-height: 250px;
+  overflow-x: auto; /* Enables horizontal scrolling */
+  overflow-y: auto; /* Enables vertical scrolling */
+  white-space: nowrap; /* Prevents wrapping of child elements */
+}

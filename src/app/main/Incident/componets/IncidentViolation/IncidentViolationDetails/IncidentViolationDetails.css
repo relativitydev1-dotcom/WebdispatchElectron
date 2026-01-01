@@ -1,0 +1,24 @@
+.callType {
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.bold {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.callAddress {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.callCaller {
+  font-weight: 12px;
+  font-size: 15px;
+}
+.callPhone {
+  font-weight: 400;
+  font-size: 12px;
+  cursor: pointer;
+}

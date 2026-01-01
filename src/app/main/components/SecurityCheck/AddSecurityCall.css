@@ -1,0 +1,12 @@
+#icon_text {
+  display: flex;
+  margin-top: 10px;
+}
+
+#security_dialog .muiltr-k3vred-MuiTypography-root-MuiDialogTitle-root {
+  padding: 0px 16px;
+}
+
+#security_dialog .muiltr-1b275vw-MuiDialogContent-root {
+  padding: 5px 16px;
+}
